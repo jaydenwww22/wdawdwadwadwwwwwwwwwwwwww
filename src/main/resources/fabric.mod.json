@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "hugortpq",
+  "version": "1.0.0",
+  "name": "Hugo RTPQ Helfer",
+  "environment": "client",
+  "entrypoints": { "client": ["hugortpq.HugoRtpq"] },
+  "depends": { "minecraft": "1.21.11", "fabricloader": "*", "fabric-api": "*" }
+}
